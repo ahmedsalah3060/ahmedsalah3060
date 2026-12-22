@@ -1,36 +1,70 @@
-<!-- About Me -->
 <div align="center">
 
-# 💫 Hi, I'm Ahmed Salah (`0xMr.Hacker`)
+<!-- Typing SVG Header -->
+<a href="https://tech-profi.vercel.app/">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=780&lines=Hi%2C+I'm+Ahmed+Salah+(0xMr.Hacker);Cybersecurity+Engineer+%26+Penetration+Tester;AI+Red+Teaming+%7C+LLM+%26+Agentic+AI+Security;Web+%7C+API+%7C+Mobile+MASVS+%7C+DevSecOps+%7C+DFIR" alt="Typing SVG" />
+</a>
 
-**Cybersecurity Engineer · Penetration Tester · AI Red Teamer · Security QA Engineer @ Bltzo**
+<p align="center">
+  <strong>Senior AppSec & Offensive Security Engineer · AI Red Teamer · Security QA Engineer @ Bltzo · TryHackMe Top 7%</strong>
+</p>
 
-🔭 I'm currently working on **AI Red Teaming (OWASP LLM Top 10 / MITRE ATLAS), Web/API & Mobile MASVS Pentesting, and Shift-Left DevSecOps**<br/>
-🏆 Ranked **Top 7% Globally on TryHackMe** (`0xMr.Hacker`) · **3rd Place** Az-Sences CTF · **50+ Vulnerabilities** Discovered & Remediated<br/>
-🎤 **OWASP Egypt** Active Member & Speaker · Former Head of Cyber Security @ **IEEE Al-Azhar** & Vice @ **GDG Al-Azhar**<br/>
-🌐 Portfolio: **[tech-profi.vercel.app](https://tech-profi.vercel.app/)** · 📫 Email: **[ahmedsalah0011223349@gmail.com](mailto:ahmedsalah0011223349@gmail.com)**
+<!-- Social Badges (GPRM Style) -->
+<p align="center">
+  <a href="https://tech-profi.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=00E5FF" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/ahmed-salah-tp/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://youtube.com/@Tech-Profi" target="_blank">
+    <img src="https://img.shields.io/badge/YouTube-Tech--Profi-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white" alt="YouTube" />
+  </a>
+  <a href="https://tryhackme.com/p/0xMr.Hacker" target="_blank">
+    <img src="https://img.shields.io/badge/TryHackMe-Top%207%25-212C42?style=for-the-badge&logo=tryhackme&logoColor=88cc14" alt="TryHackMe" />
+  </a>
+  <a href="mailto:ahmedsalah0011223349@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
 </div>
 
 ---
 
-<!-- Stats (GPRM Aura Theme) -->
-<div align="center">
+### `>_ whoami`
 
-## 📊 GitHub Stats & TryHackMe
+```yaml
+name: Ahmed Salah
+handle: 0xMr.Hacker
+github: ahmedsalah3060
+youtube: Tech-Profi
+email: ahmedsalah0011223349@gmail.com
+role: Cybersecurity Engineer, Penetration Tester & AI Red Teamer
+current_work: Security QA Engineer @ Bltzo
+location: Cairo, Egypt (Available Globally)
+community:
+  - OWASP Egypt Active Member & Speaker
+  - Former Head of Cyber Security @ IEEE Al-Azhar
+  - Former Vice of Cyber Security @ GDG on Campus Al-Azhar
+focus:
+  - AI Red Teaming & LLM Security (OWASP LLM Top 10 / MITRE ATLAS)
+  - Web & API Penetration Testing (OWASP Top 10 / WSTG / ASVS)
+  - Mobile Application Security (Android / MASVS / Frida)
+  - Shift-Left DevSecOps, Reverse Engineering (Ghidra) & DFIR
+```
 
-<a href="https://tryhackme.com/p/0xMr.Hacker">
-  <img src="https://tryhackme-badges.s3.amazonaws.com/0xMr.Hacker.png" alt="TryHackMe Badge" />
-</a>
-<br/><br/>
+---
 
-<img src="https://github-readme-stats.vercel.app/api?username=ahmedsalah3060&theme=aura&hide_border=true&include_all_commits=true&count_private=true" width="55%" />
-<br/>
-<img src="https://streak-stats.demolab.com?user=ahmedsalah3060&theme=aura&hide_border=true" width="50%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedsalah3060&theme=aura&hide_border=true&include_all_commits=true&count_private=true&layout=compact" width="36%" />
-<br/>
+### 🛡️ Core Capabilities
 
-</div>
+| Domain | Specializations & Standards |
+| :--- | :--- |
+| **AI Red Teaming & LLM Security** | `OWASP Top 10 for LLM/AI`, `MITRE ATLAS`, Direct & Indirect Prompt Injection, Jailbreaking, System Prompt Leakage, RAG Bypass & Data Exfiltration, Agentic AI Hijacking & Tool Abuse |
+| **Offensive Security** | Web & API Pentesting (`OWASP Web/API Top 10`, `WSTG v4.2`), Business Logic & IDOR/Race Conditions, Mobile AppSec (`MASVS/MASTG`, Frida, Objection) |
+| **DevSecOps & QA Automation** | Shift-Left Security (`OWASP SAMM`), Selenium WebDriver, Custom Python/Bash CI/CD Security Gates |
+| **Reverse Engineering & DFIR** | Binary Analysis (`Ghidra`, `IDA Pro`, `x64dbg`), Malware Analysis, Memory Forensics (`Volatility`) |
+| **Defensive & Hardening** | SIEM & Threat Hunting (`Wazuh`, `Elasticsearch`, Sigma/YARA), Linux Kernel Hardening (`CIS Benchmarks`) |
 
 ---
 
@@ -45,22 +79,43 @@
 
 ---
 
-<!-- GitHub Trophies (GPRM Extra) -->
-<div align="center">
+### 🚀 Featured Projects & Audit Case Studies
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=ahmedsalah3060&theme=aura&no-frame=true&no-bg=true&margin-w=4)
-
-</div>
+- **[AI & Cloud Infrastructure Security Governance Framework](https://tech-profi.vercel.app/projects)** — Security governance & AI Red Teaming blueprint mapping `OWASP Top 10 for LLM/AI`, `CIS Benchmarks`, and `ISO 27001` against prompt injection and data exfiltration vectors.
+- **[Enterprise AI/LLM Prompt Leak & RAG Bypass Audit](https://tech-profi.vercel.app/)** — Offensive AI Red Team engagement identifying and remediating prompt leakage, RAG retrieval bypasses, and unsafe agentic tool boundaries.
+- **[DevSecOps & Automated Security Testing Pipeline](https://tech-profi.vercel.app/projects)** — Automated OWASP Top 10 security checks and regression testing integrated into CI/CD workflows (`Python`, `Bash`, `Selenium`, `Docker`).
+- **[Enterprise SIEM & Automated Threat Detection System](https://tech-profi.vercel.app/projects)** — Real-time log telemetry ingestion, correlation, and alerting architecture across Linux & Windows nodes (`Wazuh`, `Elasticsearch`, `Logstash`).
+- **[API-Pentest](https://github.com/ahmedsalah3060/API-Pentest)** — Python tooling & workflows for API security testing.
 
 ---
 
-<!-- Social Connections (GPRM Style) -->
+### 🏅 Achievements & Community
+
+- **TryHackMe:** Ranked **Top 7% Globally** (`0xMr.Hacker`)
+- **Az-Sences CTF:** **3rd Place** Championship Winner
+- **Vulnerability Discovery:** **50+ vulnerabilities** discovered & remediated across Web, API, Mobile, and AI targets
+- **Certification:** Certified Red Teaming, Ethical Hacking & Pentest — *Red Nexus Academy*
+- **Leadership:** OWASP Egypt Active Member & Speaker · Head of Cyber Security @ IEEE Al-Azhar · Vice of Cyber Security @ GDG on Campus Al-Azhar
+
+---
+
+<!-- Stats & Trophies (GPRM Aura Theme) -->
 <div align="center">
 
-## 🌐 Connect with Me
+## 📊 Live Stats & Trophies
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://tech-profi.vercel.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-salah-tp/) [![YouTube](https://img.shields.io/badge/YouTube-Tech--Profi-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)](https://youtube.com/@Tech-Profi) [![TryHackMe](https://img.shields.io/badge/TryHackMe-Top%207%25-212C42?style=for-the-badge&logo=tryhackme&logoColor=88cc14)](https://tryhackme.com/p/0xMr.Hacker) [![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahmedsalah0011223349@gmail.com)
+<a href="https://tryhackme.com/p/0xMr.Hacker">
+  <img src="https://tryhackme-badges.s3.amazonaws.com/0xMr.Hacker.png" alt="TryHackMe Badge" />
+</a>
+<br/><br/>
+
+<img src="https://github-readme-stats.vercel.app/api?username=ahmedsalah3060&theme=aura&hide_border=true&include_all_commits=true&count_private=true" width="55%" />
+<br/>
+<img src="https://streak-stats.demolab.com?user=ahmedsalah3060&theme=aura&hide_border=true" width="50%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedsalah3060&theme=aura&hide_border=true&include_all_commits=true&count_private=true&layout=compact" width="36%" />
+<br/><br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=ahmedsalah3060&theme=aura&no-frame=true&no-bg=true&margin-w=4" alt="GitHub Trophies" />
 
 </div>
 
@@ -73,9 +128,14 @@
 
 </div>
 
-<!-- Visit Counter (GPRM) -->
+<!-- Visit Counter & Footer -->
 <div align="center">
 
 [![](https://visitcount.itsvg.in/api?id=ahmedsalah3060&icon=10&color=6)](https://visitcount.itsvg.in)
+
+<br/>
+
+<em>"Securing Digital Assets via Offensive & Defensive Precision."</em><br/>
+Open for AI Red Teaming, Penetration Testing, and DevSecOps Collaborations — <a href="mailto:ahmedsalah0011223349@gmail.com">Email Me</a> · <a href="https://tech-profi.vercel.app/contact">Request an Audit</a>
 
 </div>
