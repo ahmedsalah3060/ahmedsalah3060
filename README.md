@@ -1,144 +1,81 @@
+<!-- About Me -->
 <div align="center">
 
-<!-- Typing SVG Header -->
-<a href="https://tech-profi.vercel.app/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=780&lines=Hi%2C+I'm+Ahmed+Salah+(0xMr.Hacker);Cybersecurity+Engineer+%26+Penetration+Tester;AI+Red+Teaming+%7C+LLM+%26+Agentic+AI+Security;Web+%7C+API+%7C+Mobile+MASVS+%7C+DevSecOps+%7C+DFIR" alt="Typing SVG" />
-</a>
+# 💫 Hi, I'm Ahmed Salah (`0xMr.Hacker`)
 
-<p align="center">
-  <strong>Senior AppSec & Offensive Security Engineer · AI Red Teamer · Security QA Engineer @ Bltzo · TryHackMe Top 5%</strong>
-</p>
+**Cybersecurity Engineer · Penetration Tester · AI Red Teamer · Security QA Engineer @ Bltzo**
 
-<!-- Social Badges -->
-<p align="center">
-  <a href="https://tech-profi.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-0B0E2A?style=for-the-badge&logo=vercel&logoColor=00E5FF" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/ahmed-salah-tp/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://tryhackme.com/p/0xMr.Hacker" target="_blank">
-    <img src="https://img.shields.io/badge/TryHackMe-Top%207%25-212C42?style=for-the-badge&logo=tryhackme&logoColor=00E676" alt="TryHackMe" />
-  </a>
-  <a href="https://youtube.com/@0xMrHacker" target="_blank">
-    <img src="https://img.shields.io/badge/YouTube-@0xMrHacker-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
-  </a>
-  <a href="mailto:ahmed.salah.sec@gmail.com">
-    <img src="https://img.shields.io/badge/Email-ahmed.salah.sec@gmail.com-10163A?style=for-the-badge&logo=gmail&logoColor=00E5FF" alt="Email" />
-  </a>
-</p>
+🔭 I'm currently working on **AI Red Teaming (OWASP LLM Top 10 / MITRE ATLAS), Web/API & Mobile MASVS Pentesting, and Shift-Left DevSecOps**<br/>
+🏆 Ranked **Top 7% Globally on TryHackMe** (`0xMr.Hacker`) · **3rd Place** Az-Sences CTF · **50+ Vulnerabilities** Discovered & Remediated<br/>
+🎤 **OWASP Egypt** Active Member & Speaker · Former Head of Cyber Security @ **IEEE Al-Azhar** & Vice @ **GDG Al-Azhar**<br/>
+🌐 Portfolio: **[tech-profi.vercel.app](https://tech-profi.vercel.app/)** · 📫 Email: **[ahmedsalah0011223349@gmail.com](mailto:ahmedsalah0011223349@gmail.com)**
 
 </div>
 
 ---
 
-### `>_ whoami`
-
-```yaml
-name: Ahmed Salah
-handle: 0xMr.Hacker
-github: ahmedsalah3060
-role: Cybersecurity Engineer, Penetration Tester & AI Red Teamer
-current_work: Security QA Engineer @ Bltzo
-location: Cairo, Egypt (Available Globally)
-community:
-  - OWASP Egypt Active Member & Speaker
-  - Former Head of Cyber Security @ IEEE Al-Azhar
-  - Former Vice of Cyber Security @ GDG on Campus Al-Azhar
-focus:
-  - AI Red Teaming & LLM Security (OWASP LLM Top 10 / MITRE ATLAS)
-  - Web & API Penetration Testing (OWASP Top 10 / WSTG / ASVS)
-  - Mobile Application Security (Android / MASVS / Frida)
-  - Shift-Left DevSecOps, Reverse Engineering (Ghidra) & DFIR
-```
-
----
-
-### Core Capabilities
-
-| Domain | Specializations & Standards |
-| :--- | :--- |
-| **AI Red Teaming & LLM Security** | `OWASP Top 10 for LLM/AI`, `MITRE ATLAS`, Direct & Indirect Prompt Injection, Jailbreaking, System Prompt Leakage, RAG Bypass & Data Exfiltration, Agentic AI Hijacking & Tool Abuse |
-| **Offensive Security** | Web & API Pentesting (`OWASP Web/API Top 10`, `WSTG v4.2`), Business Logic & IDOR/Race Conditions, Mobile AppSec (`MASVS/MASTG`, Frida, Objection) |
-| **DevSecOps & QA Automation** | Shift-Left Security (`OWASP SAMM`), Selenium WebDriver, Custom Python/Bash CI/CD Security Gates |
-| **Reverse Engineering & DFIR** | Binary Analysis (`Ghidra`, `IDA Pro`, `x64dbg`), Malware Analysis, Memory Forensics (`Volatility`) |
-| **Defensive & Hardening** | SIEM & Threat Hunting (`Wazuh`, `Elasticsearch`, Sigma/YARA), Linux Kernel Hardening (`CIS Benchmarks`) |
-
----
-
-### Security Arsenal & Tech Stack
-
-**Languages & Scripting**
-
-![Python](https://img.shields.io/badge/Python-10163A?style=for-the-badge&logo=python&logoColor=00E5FF)
-![Bash](https://img.shields.io/badge/Bash%2FShell-10163A?style=for-the-badge&logo=gnubash&logoColor=00E676)
-![JavaScript](https://img.shields.io/badge/JavaScript-10163A?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![SQL](https://img.shields.io/badge/SQL-10163A?style=for-the-badge&logo=mysql&logoColor=00E5FF)
-
-**AI Red Teaming & Threat Frameworks**
-
-![OWASP LLM Top 10](https://img.shields.io/badge/OWASP_LLM_Top_10-10163A?style=for-the-badge&logo=owasp&logoColor=00E5FF)
-![MITRE ATLAS](https://img.shields.io/badge/MITRE_ATLAS-10163A?style=for-the-badge&logo=target&logoColor=00E676)
-![AI Red Teaming](https://img.shields.io/badge/AI_Red_Teaming-10163A?style=for-the-badge&logo=openai&logoColor=00E5FF)
-![Prompt Injection](https://img.shields.io/badge/Prompt_Injection_%26_RAG_Sec-10163A?style=for-the-badge&logo=shield&logoColor=FF3D00)
-
-**Offensive, Reversing & DevSecOps**
-
-![Burp Suite](https://img.shields.io/badge/Burp_Suite_Pro-10163A?style=for-the-badge&logo=burpsuite&logoColor=FF6633)
-![OWASP ZAP](https://img.shields.io/badge/OWASP_ZAP-10163A?style=for-the-badge&logo=owasp&logoColor=white)
-![Metasploit](https://img.shields.io/badge/Metasploit-10163A?style=for-the-badge&logo=metasploit&logoColor=00E5FF)
-![Wireshark](https://img.shields.io/badge/Wireshark-10163A?style=for-the-badge&logo=wireshark&logoColor=1679A7)
-![Ghidra](https://img.shields.io/badge/Ghidra-10163A?style=for-the-badge&logo=gnu&logoColor=FF3D00)
-![Selenium](https://img.shields.io/badge/Selenium-10163A?style=for-the-badge&logo=selenium&logoColor=00E676)
-![Docker](https://img.shields.io/badge/Docker-10163A?style=for-the-badge&logo=docker&logoColor=2496ED)
-![Elasticsearch](https://img.shields.io/badge/Wazuh_%2F_ELK-10163A?style=for-the-badge&logo=elasticsearch&logoColor=00E5FF)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-10163A?style=for-the-badge&logo=kalilinux&logoColor=557C94)
-![Red Hat](https://img.shields.io/badge/Red_Hat-10163A?style=for-the-badge&logo=redhat&logoColor=EE0000)
-
----
-
-### Featured Projects & Audit Case Studies
-
-- **[AI & Cloud Infrastructure Security Governance Framework](https://tech-profi.vercel.app/projects)** — Security governance & AI Red Teaming blueprint mapping `OWASP Top 10 for LLM/AI`, `CIS Benchmarks`, and `ISO 27001` against prompt injection and data exfiltration vectors.
-- **[Enterprise AI/LLM Prompt Leak & RAG Bypass Audit](https://tech-profi.vercel.app/)** — Offensive AI Red Team engagement identifying and remediating prompt leakage, RAG retrieval bypasses, and unsafe agentic tool boundaries.
-- **[DevSecOps & Automated Security Testing Pipeline](https://tech-profi.vercel.app/projects)** — Automated OWASP Top 10 security checks and regression testing integrated into CI/CD workflows (`Python`, `Bash`, `Selenium`, `Docker`).
-- **[Enterprise SIEM & Automated Threat Detection System](https://tech-profi.vercel.app/projects)** — Real-time log telemetry ingestion, correlation, and alerting architecture across Linux & Windows nodes (`Wazuh`, `Elasticsearch`, `Logstash`).
-- **[API-Pentest](https://github.com/ahmedsalah3060/API-Pentest)** — Python tooling & workflows for API security testing.
-
----
-
-### Achievements & Community
-
-- **TryHackMe:** Ranked **Top 7% Globally** (`0xMr.Hacker`)
-- **Az-Sences CTF:** **3rd Place** Championship Winner
-- **Vulnerability Discovery:** **50+ vulnerabilities** discovered & remediated across Web, API, Mobile, and AI targets
-- **Certification:** Certified Red Teaming, Ethical Hacking & Pentest — *Red Nexus Academy*
-- **Leadership:** OWASP Egypt Active Member & Speaker · Head of Cyber Security @ IEEE Al-Azhar · Vice of Cyber Security @ GDG on Campus Al-Azhar
-
----
-
-### Live Stats
-
+<!-- Stats (GPRM Aura Theme) -->
 <div align="center">
+
+## 📊 GitHub Stats & TryHackMe
 
 <a href="https://tryhackme.com/p/0xMr.Hacker">
   <img src="https://tryhackme-badges.s3.amazonaws.com/0xMr.Hacker.png" alt="TryHackMe Badge" />
 </a>
-
 <br/><br/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ahmedsalah3060&show_icons=true&theme=tokyonight&bg_color=0B0E2A&border_color=1E295D&title_color=00E5FF&icon_color=00E676&text_color=E2E8F0&hide_border=false" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedsalah3060&layout=compact&theme=tokyonight&bg_color=0B0E2A&border_color=1E295D&title_color=00E5FF&text_color=E2E8F0" alt="Top Languages" />
-
+<img src="https://github-readme-stats.vercel.app/api?username=ahmedsalah3060&theme=aura&hide_border=true&include_all_commits=true&count_private=true" width="55%" />
 <br/>
-
-<img src="https://streak-stats.demolab.com?user=ahmedsalah3060&theme=tokyonight&background=0B0E2A&border=1E295D&ring=00E5FF&fire=00E676&currStreakLabel=00E5FF" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com?user=ahmedsalah3060&theme=aura&hide_border=true" width="50%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedsalah3060&theme=aura&hide_border=true&include_all_commits=true&count_private=true&layout=compact" width="36%" />
+<br/>
 
 </div>
 
 ---
 
-<p align="center">
-  <em>"Securing Digital Assets via Offensive & Defensive Precision."</em><br/>
-  Open for AI Red Teaming, Penetration Testing, and DevSecOps Collaborations — <a href="https://tech-profi.vercel.app/contact">Request an Audit</a>
-</p>
+<!-- Tech Stack (GPRM Style) -->
+<div align="center">
+
+## 💻 Tech Stack & Security Arsenal ⚡
+
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Shell Script](https://img.shields.io/badge/shell_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![AI Red Teaming](https://img.shields.io/badge/AI%20Red%20Teaming-7C3AED?style=for-the-badge&logo=openai&logoColor=white) ![OWASP LLM Top 10](https://img.shields.io/badge/OWASP%20LLM%20Top%2010-000000?style=for-the-badge&logo=owasp&logoColor=white) ![MITRE ATLAS](https://img.shields.io/badge/MITRE%20ATLAS-005B94?style=for-the-badge&logo=target&logoColor=white) ![Burp Suite](https://img.shields.io/badge/Burp%20Suite%20Pro-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white) ![OWASP ZAP](https://img.shields.io/badge/OWASP%20ZAP-00549E?style=for-the-badge&logo=owasp&logoColor=white) ![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white) ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white) ![Ghidra](https://img.shields.io/badge/Ghidra-FF3D00?style=for-the-badge&logo=gnu&logoColor=white) ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Elasticsearch](https://img.shields.io/badge/Wazuh%20%2F%20ELK-005571?style=for-the-badge&logo=elasticsearch&logoColor=white) ![Kali Linux](https://img.shields.io/badge/Kali-268BEE?style=for-the-badge&logo=kalilinux&logoColor=white) ![Red Hat](https://img.shields.io/badge/Red%20Hat-EE0000?style=for-the-badge&logo=redhat&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+
+</div>
+
+---
+
+<!-- GitHub Trophies (GPRM Extra) -->
+<div align="center">
+
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=ahmedsalah3060&theme=aura&no-frame=true&no-bg=true&margin-w=4)
+
+</div>
+
+---
+
+<!-- Social Connections (GPRM Style) -->
+<div align="center">
+
+## 🌐 Connect with Me
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://tech-profi.vercel.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-salah-tp/) [![YouTube](https://img.shields.io/badge/YouTube-Tech--Profi-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)](https://youtube.com/@Tech-Profi) [![TryHackMe](https://img.shields.io/badge/TryHackMe-Top%207%25-212C42?style=for-the-badge&logo=tryhackme&logoColor=88cc14)](https://tryhackme.com/p/0xMr.Hacker) [![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahmedsalah0011223349@gmail.com)
+
+</div>
+
+---
+
+<!-- Snake Animation -->
+<div align="center">
+
+![snake gif](https://github.com/ahmedsalah3060/ahmedsalah3060/blob/output/github-snake-dark.svg)
+
+</div>
+
+<!-- Visit Counter (GPRM) -->
+<div align="center">
+
+[![](https://visitcount.itsvg.in/api?id=ahmedsalah3060&icon=10&color=6)](https://visitcount.itsvg.in)
+
+</div>
