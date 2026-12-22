@@ -104,8 +104,8 @@ focus:
 
 ## 📊 Live Stats & Trophies
 
-<a href="https://tryhackme.com/p/0xMr.Hacker">
-  <img src="https://tryhackme-badges.s3.amazonaws.com/0xMr.Hacker.png" alt="TryHackMe Badge" />
+<a href="https://tryhackme.com/p/0xMr.Hacker" target="_blank">
+  <img src="https://img.shields.io/badge/TryHackMe-0xMr.Hacker%20%7C%20Top%207%25%20Global-15141b?style=for-the-badge&logo=tryhackme&logoColor=88cc14&labelColor=212C42" alt="TryHackMe Profile" />
 </a>
 <br/><br/>
 
@@ -115,10 +115,30 @@ focus:
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedsalah3060&theme=aura&hide_border=true&include_all_commits=true&count_private=true&layout=compact" width="36%" />
 <br/><br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=ahmedsalah3060&theme=aura&no-frame=true&no-bg=true&margin-w=4" alt="GitHub Trophies" />
+<img src="https://github-trophies.vercel.app/?username=ahmedsalah3060&theme=aura&no-frame=true&no-bg=true&margin-w=4" alt="GitHub Trophies" />
 
 </div>
 
+---
+
+<!-- Snake Animation -->
+<div align="center">
+
+![snake gif](https://raw.githubusercontent.com/ahmedsalah3060/ahmedsalah3060/output/github-snake-dark.svg)
+
+</div>
+
+<!-- Visit Counter & Footer -->
+<div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=ahmedsalah3060&label=Profile%20views&color=7C3AED&style=for-the-badge" alt="Profile Views" />
+
+<br/><br/>
+
+<em>"Securing Digital Assets via Offensive & Defensive Precision."</em><br/>
+Open for AI Red Teaming, Penetration Testing, and DevSecOps Collaborations — <a href="mailto:ahmedsalah0011223349@gmail.com">Email Me</a> · <a href="https://tech-profi.vercel.app/contact">Request an Audit</a>
+
+</div>
 ---
 
 <!-- Snake Animation -->
