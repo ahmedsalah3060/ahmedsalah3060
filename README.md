@@ -44,7 +44,7 @@ role: Cybersecurity Engineer, Penetration Tester & AI Red Teamer
 current_work: Security QA Engineer @ Bltzo
 location: Cairo, Egypt (Available Globally)
 community:
-  - OWASP Egypt Active Member & Speaker
+  - OWASP Egypt Active Member
   - Former Head of Cyber Security @ IEEE Al-Azhar
   - Former Vice of Cyber Security @ GDG on Campus Al-Azhar
 focus:
@@ -95,7 +95,7 @@ focus:
 - **Az-Sences CTF:** **3rd Place** Championship Winner
 - **Vulnerability Discovery:** **50+ vulnerabilities** discovered & remediated across Web, API, Mobile, and AI targets
 - **Certification:** Certified Red Teaming, Ethical Hacking & Pentest — *Red Nexus Academy*
-- **Leadership:** OWASP Egypt Active Member & Speaker · Head of Cyber Security @ IEEE Al-Azhar · Vice of Cyber Security @ GDG on Campus Al-Azhar
+- **Leadership:** OWASP Egypt Active Member · Head of Cyber Security @ IEEE Al-Azhar · Vice of Cyber Security @ GDG on Campus Al-Azhar
 
 ---
 
