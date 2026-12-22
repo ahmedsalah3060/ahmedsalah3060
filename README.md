@@ -6,7 +6,7 @@
 </a>
 
 <p align="center">
-  <strong>Senior AppSec & Offensive Security Engineer · AI Red Teamer · Security Engineer @ Bltzo · TryHackMe Top 5%</strong>
+  <strong>Senior AppSec & Offensive Security Engineer · AI Red Teamer · Security QA Engineer @ Bltzo · TryHackMe Top 7%</strong>
 </p>
 
 <!-- Social Badges (GPRM Style) -->
@@ -41,10 +41,10 @@ github: ahmedsalah3060
 youtube: Tech-Profi
 email: ahmedsalah0011223349@gmail.com
 role: Cybersecurity Engineer, Penetration Tester & AI Red Teamer
-current_work: Security Engineer @ Bltzo
+current_work: Security QA Engineer @ Bltzo
 location: Cairo, Egypt (Available Globally)
 community:
-  - OWASP Egypt Active Member
+  - OWASP Egypt Active Member & Speaker
   - Former Head of Cyber Security @ IEEE Al-Azhar
   - Former Vice of Cyber Security @ GDG on Campus Al-Azhar
 focus:
@@ -91,15 +91,15 @@ focus:
 
 ### 🏅 Achievements & Community
 
-- **TryHackMe:** Ranked **Top 5% Globally** (`0xMr.Hacker`)
+- **TryHackMe:** Ranked **Top 7% Globally** (`0xMr.Hacker`)
 - **Az-Sences CTF:** **3rd Place** Championship Winner
 - **Vulnerability Discovery:** **50+ vulnerabilities** discovered & remediated across Web, API, Mobile, and AI targets
 - **Certification:** Certified Red Teaming, Ethical Hacking & Pentest — *Red Nexus Academy*
-- **Leadership:** OWASP Egypt Active Member · Head of Cyber Security @ IEEE Al-Azhar · Vice of Cyber Security @ GDG on Campus Al-Azhar
+- **Leadership:** OWASP Egypt Active Member & Speaker · Head of Cyber Security @ IEEE Al-Azhar · Vice of Cyber Security @ GDG on Campus Al-Azhar
 
 ---
 
-<!-- Stats & Trophies (GPRM Aura Theme) -->
+<!-- Stats & Trophies -->
 <div align="center">
 
 ## 📊 Live Stats & Trophies
@@ -115,7 +115,7 @@ focus:
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedsalah3060&theme=aura&hide_border=true&include_all_commits=true&count_private=true&layout=compact" width="36%" />
 <br/><br/>
 
-<img src="https://github-trophies.vercel.app/?username=ahmedsalah3060&theme=aura&no-frame=true&no-bg=true&margin-w=4" alt="GitHub Trophies" />
+<img src="https://github-trophies.vercel.app/?username=ahmedsalah3060&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&rank=SECRET,SSS,SS,S,AAA,AA,A,B,C" alt="GitHub Trophies" />
 
 </div>
 
@@ -134,26 +134,6 @@ focus:
 <img src="https://komarev.com/ghpvc/?username=ahmedsalah3060&label=Profile%20views&color=7C3AED&style=for-the-badge" alt="Profile Views" />
 
 <br/><br/>
-
-<em>"Securing Digital Assets via Offensive & Defensive Precision."</em><br/>
-Open for AI Red Teaming, Penetration Testing, and DevSecOps Collaborations — <a href="mailto:ahmedsalah0011223349@gmail.com">Email Me</a> · <a href="https://tech-profi.vercel.app/contact">Request an Audit</a>
-
-</div>
----
-
-<!-- Snake Animation -->
-<div align="center">
-
-![snake gif](https://github.com/ahmedsalah3060/ahmedsalah3060/blob/output/github-snake-dark.svg)
-
-</div>
-
-<!-- Visit Counter & Footer -->
-<div align="center">
-
-[![](https://visitcount.itsvg.in/api?id=ahmedsalah3060&icon=10&color=6)](https://visitcount.itsvg.in)
-
-<br/>
 
 <em>"Securing Digital Assets via Offensive & Defensive Precision."</em><br/>
 Open for AI Red Teaming, Penetration Testing, and DevSecOps Collaborations — <a href="mailto:ahmedsalah0011223349@gmail.com">Email Me</a> · <a href="https://tech-profi.vercel.app/contact">Request an Audit</a>
