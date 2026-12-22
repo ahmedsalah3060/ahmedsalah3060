@@ -6,7 +6,7 @@
 </a>
 
 <p align="center">
-  <strong>Senior AppSec & Offensive Security Engineer · AI Red Teamer · Security QA Engineer @ Bltzo · TryHackMe Top 7%</strong>
+  <strong>Senior AppSec & Offensive Security Engineer · AI Red Teamer · Security Engineer @ Bltzo · TryHackMe Top 5%</strong>
 </p>
 
 <!-- Social Badges (GPRM Style) -->
@@ -21,7 +21,7 @@
     <img src="https://img.shields.io/badge/YouTube-Tech--Profi-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white" alt="YouTube" />
   </a>
   <a href="https://tryhackme.com/p/0xMr.Hacker" target="_blank">
-    <img src="https://img.shields.io/badge/TryHackMe-Top%207%25-212C42?style=for-the-badge&logo=tryhackme&logoColor=88cc14" alt="TryHackMe" />
+    <img src="https://img.shields.io/badge/TryHackMe-Top%205%25-212C42?style=for-the-badge&logo=tryhackme&logoColor=88cc14" alt="TryHackMe" />
   </a>
   <a href="mailto:ahmedsalah0011223349@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
@@ -41,7 +41,7 @@ github: ahmedsalah3060
 youtube: Tech-Profi
 email: ahmedsalah0011223349@gmail.com
 role: Cybersecurity Engineer, Penetration Tester & AI Red Teamer
-current_work: Security QA Engineer @ Bltzo
+current_work: Security Engineer @ Bltzo
 location: Cairo, Egypt (Available Globally)
 community:
   - OWASP Egypt Active Member
@@ -91,7 +91,7 @@ focus:
 
 ### 🏅 Achievements & Community
 
-- **TryHackMe:** Ranked **Top 7% Globally** (`0xMr.Hacker`)
+- **TryHackMe:** Ranked **Top 5% Globally** (`0xMr.Hacker`)
 - **Az-Sences CTF:** **3rd Place** Championship Winner
 - **Vulnerability Discovery:** **50+ vulnerabilities** discovered & remediated across Web, API, Mobile, and AI targets
 - **Certification:** Certified Red Teaming, Ethical Hacking & Pentest — *Red Nexus Academy*
@@ -105,7 +105,7 @@ focus:
 ## 📊 Live Stats & Trophies
 
 <a href="https://tryhackme.com/p/0xMr.Hacker" target="_blank">
-  <img src="https://img.shields.io/badge/TryHackMe-0xMr.Hacker%20%7C%20Top%207%25%20Global-15141b?style=for-the-badge&logo=tryhackme&logoColor=88cc14&labelColor=212C42" alt="TryHackMe Profile" />
+  <img src="https://img.shields.io/badge/TryHackMe-0xMr.Hacker%20%7C%20Top%205%25%20Global-15141b?style=for-the-badge&logo=tryhackme&logoColor=88cc14&labelColor=212C42" alt="TryHackMe Profile" />
 </a>
 <br/><br/>
 
