@@ -6,7 +6,7 @@
 </a>
 
 <p align="center">
-  <strong>Senior AppSec & Offensive Security Engineer · AI Red Teamer · Security QA Engineer @ Bltzo · TryHackMe Top 7%</strong>
+  <strong>Senior AppSec & Offensive Security Engineer · AI Red Teamer · Security Engineer @ Bltzo · TryHackMe Top 5%</strong>
 </p>
 
 <!-- Social Badges (GPRM Style) -->
@@ -41,7 +41,7 @@ github: ahmedsalah3060
 youtube: Tech-Profi
 email: ahmedsalah0011223349@gmail.com
 role: Cybersecurity Engineer, Penetration Tester & AI Red Teamer
-current_work: Security QA Engineer @ Bltzo
+current_work: Security Engineer @ Bltzo
 location: Cairo, Egypt (Available Globally)
 community:
   - OWASP Egypt Active Member
@@ -91,7 +91,7 @@ focus:
 
 ### 🏅 Achievements & Community
 
-- **TryHackMe:** Ranked **Top 7% Globally** (`0xMr.Hacker`)
+- **TryHackMe:** Ranked **Top 5% Globally** (`0xMr.Hacker`)
 - **Az-Sences CTF:** **3rd Place** Championship Winner
 - **Vulnerability Discovery:** **50+ vulnerabilities** discovered & remediated across Web, API, Mobile, and AI targets
 - **Certification:** Certified Red Teaming, Ethical Hacking & Pentest — *Red Nexus Academy*
